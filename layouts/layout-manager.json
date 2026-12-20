@@ -1,0 +1,102 @@
+{
+  "id": "root",
+  "type": "column",
+  "title": "Layout Manager",
+  "preview": "layouts/layout-manager.svg",
+  "background": "chrome",
+  "resizable": false,
+  "children": [
+    {
+      "id": "bar",
+      "type": "block",
+      "size": {
+        "px": 52
+      },
+      "window_drag": true,
+      "content": {
+        "mod": "layout-manager",
+        "props": {
+          "part": "bar",
+          "repo": ""
+        }
+      }
+    },
+    {
+      "id": "stage",
+      "type": "column",
+      "divider": {
+        "width": 1,
+        "color": "border",
+        "hover": "accent",
+        "active": "accent"
+      },
+      "children": [
+        {
+          "id": "body",
+          "type": "row",
+          "children": [
+            {
+              "id": "list",
+              "type": "block",
+              "min": 330,
+              "content": {
+                "mod": "layout-manager",
+                "props": {
+                  "part": "list"
+                }
+              }
+            },
+            {
+              "id": "detail",
+              "type": "block",
+              "size": {
+                "px": 460
+              },
+              "min": 300,
+              "max": 720,
+              "content": {
+                "mod": "layout-manager",
+                "props": {
+                  "part": "detail"
+                }
+              }
+            }
+          ],
+          "size": {
+            "weight": 1
+          },
+          "divider": {
+            "width": 1,
+            "color": "border"
+          }
+        },
+        {
+          "id": "terminal-drawer",
+          "type": "block",
+          "hidden": true,
+          "size": {
+            "px": 260
+          },
+          "min": 120,
+          "background": "background",
+          "content": {
+            "tab": "active"
+          }
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "type": "block",
+      "size": {
+        "px": 30
+      },
+      "content": {
+        "mod": "layout-manager",
+        "props": {
+          "part": "footer"
+        }
+      }
+    }
+  ]
+}
